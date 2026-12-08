@@ -1,3 +1,9 @@
+---
+type: note
+updated: 2026-12-08
+tags: [agent]
+---
+
 # flosSkills
 
 My personal agent skills, one folder per skill (`<skill>/SKILL.md`).
